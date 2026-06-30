@@ -1,0 +1,10 @@
+langgraph
+groq
+streamlit
+langchain-groq
+yfinance
+newsapi-python
+pycoingecko
+requests
+streamlit
+python-dotenv   

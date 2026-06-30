@@ -1,0 +1,23 @@
+# python viritual environment
+env3.0/
+venv/
+.venv
+
+#environment variables 
+.env
+
+#python cache
+__pycache__/
+*.py[cod]
+
+#VS Code settings
+.vscode/
+
+#os files 
+.DS_Store
+Thumbs.db
+
+#Log files
+*.Log
+
+MarketMind_Documentation.md

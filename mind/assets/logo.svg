@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <text x="2" y="54" font-family="Space Grotesk, sans-serif" font-size="58" font-weight="800" fill="#5b4cf5">M</text>
+  <polyline points="12,50 20,33 29,41 42,18" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="18" r="4" fill="#5b4cf5"/>
+</svg>
